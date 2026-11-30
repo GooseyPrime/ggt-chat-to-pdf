@@ -28,7 +28,7 @@
     "@types/chrome": "^0.3.7",
     "@types/jsdom": "^30.0.0",
     "@types/node": "^26.6.6",
-    "@types/react": "^19.1.13",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.1.9",
     "esbuild": "^0.28.2",
     "jsdom": "^31.0.1",
